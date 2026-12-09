@@ -443,16 +443,11 @@ const navigationSections = [...siteHeader.querySelectorAll(".site-nav a, .source
   link, section: document.getElementById(link.hash.slice(1)),
 }));
 let currentSection;
+let clickedSection;
+let sectionScrollTimer;
 
-function markCurrentSection() {
-  const readingLine = siteHeader.offsetHeight + 17;
-  // The final section can be too short for its heading to reach the reading line.
-  const atPageEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
-  const active = atPageEnd ? navigationSections.at(-1) : navigationSections.find(({ section }) => {
-    const { top, bottom } = section.getBoundingClientRect();
-    return top <= readingLine && bottom > readingLine;
-  });
-  if (active === currentSection) return;
+function selectNavigationSection(active, redraw = false) {
+  if (active === currentSection && !redraw) return;
   currentSection?.link.removeAttribute("aria-current");
   currentSection?.link.querySelector(".site-nav-brush")?.remove();
   active?.link.setAttribute("aria-current", "location");
@@ -463,6 +458,50 @@ function markCurrentSection() {
     active.link.prepend(brush);
   }
 }
+
+function finishSectionScroll() {
+  if (!clickedSection) return;
+  clearTimeout(sectionScrollTimer);
+  clickedSection = undefined;
+  markCurrentSection();
+}
+
+function markCurrentSection() {
+  if (clickedSection) {
+    // Keep the clicked item selected while native smooth scrolling passes other sections.
+    clearTimeout(sectionScrollTimer);
+    sectionScrollTimer = setTimeout(finishSectionScroll, 180);
+    return;
+  }
+
+  const readingLine = siteHeader.offsetHeight + 17;
+  // The final section can be too short for its heading to reach the reading line.
+  const atPageEnd = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 1;
+  const active = atPageEnd ? navigationSections.at(-1) : navigationSections.find(({ section }) => {
+    const { top, bottom } = section.getBoundingClientRect();
+    return top <= readingLine && bottom > readingLine;
+  });
+  selectNavigationSection(active);
+}
+
+for (const entry of navigationSections) {
+  entry.link.addEventListener("click", event => {
+    if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    clickedSection = entry;
+    selectNavigationSection(entry, true);
+    markCurrentSection();
+  });
+}
+
+window.addEventListener("hashchange", () => {
+  if (clickedSection && location.hash !== clickedSection.link.hash) finishSectionScroll();
+});
+window.addEventListener("wheel", finishSectionScroll, { passive: true });
+window.addEventListener("touchmove", finishSectionScroll, { passive: true });
+const scrollKeys = new Set(["ArrowUp", "ArrowDown", "PageUp", "PageDown", "Home", "End", " "]);
+window.addEventListener("keydown", event => {
+  if (!event.defaultPrevented && scrollKeys.has(event.key)) finishSectionScroll();
+});
 
 function syncNavigationHeight() {
   document.documentElement.style.setProperty("--header-height", siteHeader.offsetHeight + "px");
