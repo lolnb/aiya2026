@@ -437,9 +437,25 @@ if (supportsDetails) {
 }
 
 const siteHeader = document.querySelector(".site-header");
+const sectionNav = siteHeader.querySelector(".site-nav");
 const navigationSections = [...siteHeader.querySelectorAll(".site-nav a, .source-link")].map(link => ({
   link, section: document.getElementById(link.hash.slice(1)),
 }));
+let currentSection;
+
+function positionSectionHighlight(animate) {
+  const link = currentSection?.link;
+  if (!link || !sectionNav.contains(link)) {
+    delete sectionNav.dataset.highlight;
+    return;
+  }
+
+  const bounds = link.getBoundingClientRect();
+  const offset = bounds.left - sectionNav.getBoundingClientRect().left;
+  sectionNav.style.setProperty("--highlight-offset", `${offset}px`);
+  sectionNav.style.setProperty("--highlight-width", `${bounds.width}px`);
+  sectionNav.dataset.highlight = animate && sectionNav.hasAttribute("data-highlight") ? "slide" : "still";
+}
 
 function markCurrentSection() {
   const readingLine = siteHeader.offsetHeight + 17;
@@ -449,18 +465,21 @@ function markCurrentSection() {
     const { top, bottom } = section.getBoundingClientRect();
     return top <= readingLine && bottom > readingLine;
   });
-  for (const entry of navigationSections) {
-    if (entry === active) entry.link.setAttribute("aria-current", "location");
-    else entry.link.removeAttribute("aria-current");
-  }
+  if (active === currentSection) return;
+  currentSection?.link.removeAttribute("aria-current");
+  active?.link.setAttribute("aria-current", "location");
+  currentSection = active;
+  positionSectionHighlight(true);
 }
 
 function syncNavigationHeight() {
   document.documentElement.style.setProperty("--header-height", siteHeader.offsetHeight + "px");
   markCurrentSection();
+  positionSectionHighlight(false);
 }
 const navigationResize = new ResizeObserver(syncNavigationHeight);
 navigationResize.observe(siteHeader);
+navigationResize.observe(sectionNav);
 window.addEventListener("scroll", markCurrentSection, { passive: true });
 syncNavigationHeight();
 
