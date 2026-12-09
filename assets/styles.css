@@ -43,22 +43,17 @@ button, summary { cursor: pointer; }
 .navbar { min-height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 750; font-size: 15px; white-space: nowrap; text-decoration: none; }
 .brand-mark { flex: none; width: 34px; height: 34px; border-radius: 7px; }
-.site-nav { position: relative; isolation: isolate; display: flex; align-items: center; justify-content: center; gap: 6px; }
-.site-nav::before {
-  content: "";
+.site-nav { display: flex; align-items: center; justify-content: center; gap: 6px; }
+.site-nav a { position: relative; isolation: isolate; }
+.site-nav-brush {
   position: absolute;
   z-index: -1;
-  inset: 0 auto 0 0;
-  width: var(--highlight-width, 0px);
-  transform: translateX(var(--highlight-offset, 0px));
-  border-radius: 7px;
-  background: var(--brand-soft);
-  opacity: 0;
+  inset: 12% 3%;
+  width: 94%;
+  height: 76%;
+  overflow: visible;
+  color: var(--brand-soft);
   pointer-events: none;
-}
-.site-nav[data-highlight]::before { opacity: 1; }
-@media (prefers-reduced-motion: no-preference) {
-  .site-nav[data-highlight="slide"]::before { transition: transform 240ms ease, width 240ms ease; }
 }
 .site-nav a, .source-link { display: block; padding: 7px 11px; border-radius: 7px; color: var(--muted); text-decoration: none; font-size: 13px; font-weight: 650; white-space: nowrap; }
 .site-nav a:hover, .site-nav a[aria-current] { color: var(--brand-dark); }
@@ -96,12 +91,11 @@ button, summary { cursor: pointer; }
   transform: translateY(-50%);
 }
 @media screen and (prefers-reduced-motion: no-preference) {
-  .hero-title-stroke path {
-    stroke-dasharray: 1;
-    animation: hero-title-draw 1.4s ease-out 160ms both;
-  }
+  .hero-title-stroke path, .site-nav-brush path { stroke-dasharray: 1; }
+  .hero-title-stroke path { animation: brush-draw 1.4s ease-out 160ms both; }
+  .site-nav-brush path { animation: brush-draw 550ms ease-out both; }
 }
-@keyframes hero-title-draw {
+@keyframes brush-draw {
   from { stroke-dashoffset: 1; }
   to { stroke-dashoffset: 0; }
 }
