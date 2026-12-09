@@ -1,0 +1,846 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="爱鸭运营系统 2026 年度复盘与 2027 年规划建议，涵盖经营成效、项目价值测算、订货履约及硬件与软件选型。">
+  <title>爱鸭项目汇报 · 2026 年度复盘与 2027 年规划</title>
+  <link rel="icon" type="image/png" sizes="128x128" href="./assets/aiya-logo.png">
+  <link rel="stylesheet" href="./assets/styles.css?v=20261209.11">
+  <script defer src="./assets/features.js"></script>
+  <script defer src="./assets/report.js?v=20261209.1"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至正文</a>
+  <header class="site-header">
+    <div class="wrap navbar">
+      <a class="brand" href="#top"><img class="brand-mark" src="./assets/aiya-logo.png" width="38" height="38" alt=""><span>爱鸭项目汇报</span></a>
+      <nav class="site-nav" aria-label="汇报章节">
+        <a href="#summary">汇报摘要</a><a href="#review">经营成效</a><a href="#architecture">交付进展</a><a href="#roadmap">2027 规划</a><a href="#guides">选型对比</a><a href="#features">功能明细</a>
+      </nav>
+      <a class="source-link" href="#sources">资料来源 <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="report-title">
+      <div class="hero-main">
+        <div class="hero-layout wrap">
+          <div class="hero-copy">
+            <p class="eyebrow">2026 年度复盘与 2027 年规划</p>
+            <h1 id="report-title">
+              <span>爱鸭数字化</span>
+              <span class="hero-title-highlight">
+                <svg class="hero-title-stroke" viewBox="0 0 120 36" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="34" aria-hidden="true" focusable="false">
+                  <path d="M-5 21 C37 20.5 68 13.5 119 14" pathLength="1"></path>
+                  <path d="M5 23 C25 22 57 16 116 15.5" pathLength="1"></path>
+                </svg>
+                项目汇报
+              </span>
+            </h1>
+            <p class="hero-description">门店运营工具已交付，订货下单板块<span>迁移完成</span>，<span>工厂发货</span>板块<span>迁移已启动</span>。</p>
+            <div class="hero-actions">
+              <a href="#summary" class="hero-action hero-action-primary">查看汇报摘要</a>
+              <a href="#roadmap" class="hero-action hero-action-secondary">查看 2027 规划</a>
+            </div>
+          </div>
+          <figure class="hero-figure">
+            <div class="hero-stage">
+              <div class="hero-word-rail hero-word-rail-members">
+                <div class="hero-word-track">
+                  <ul class="hero-word-list" role="list" aria-label="顾客与会员">
+                    <li>扫码点单</li><li>会员储值</li><li>会员专属价</li><li>门店自取</li><li>外卖点单</li>
+                    <li>优惠券核销</li><li>储值赠额</li><li>满减活动</li><li>邀请奖励</li><li>会员复购</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="hero-word-rail hero-word-rail-checkout">
+                <div class="hero-word-track">
+                  <ul class="hero-word-list" role="list" aria-label="门店收银与库存">
+                    <li>称重收银</li><li>刷码支付</li><li>前台点单</li><li>小票打印</li><li>库存盘点</li>
+                    <li>商品上架</li><li>条码录入</li><li>库存查询</li><li>订单退款</li><li>商品分类</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="hero-illustration">
+                <img src="./assets/store-scene-hd.webp" width="1080" height="998" fetchpriority="high" alt="爱鸭门店场景示意，顾客在收银柜台点单，店外有配送员">
+              </div>
+              <div class="hero-word-rail hero-word-rail-operations">
+                <div class="hero-word-track">
+                  <ul class="hero-word-list" role="list" aria-label="店长与经营管理">
+                    <li>经营数据</li><li>自动记账</li><li>订单推送</li><li>店长助手</li><li>商品管理</li>
+                    <li>结算数据</li><li>销售统计</li><li>物料维护</li><li>门店管理</li><li>财务对账</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="hero-word-rail hero-word-rail-fulfillment">
+                <div class="hero-word-track">
+                  <ul class="hero-word-list" role="list" aria-label="订货与履约">
+                    <li>门店订货</li><li>外卖配送</li><li>订单汇总</li><li>工厂发货</li><li>线路配送</li>
+                    <li>仓库分拣</li><li>封包标签</li><li>物流交接</li><li>收货确认</li><li>差异退款</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+            <figcaption>
+              <a href="#source-review" data-source-range="2">复盘材料第 2 页</a>
+              <button class="hero-word-toggle" type="button" hidden>暂停词语滚动</button>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="summary" aria-labelledby="summary-title">
+      <header class="section-heading">
+        <h2 id="summary-title">本次汇报的三个结论</h2>
+      </header>
+      <div class="lead-grid">
+        <article class="panel lead-card">
+          <p class="item-label">门店经营</p>
+          <h3>会员、收银和店长工具已交付</h3>
+          <p>门店可使用会员储值、专属价、称重收银和自动记账。店长可在助手查看经营和结算数据。</p>
+          <a class="detail-trigger" href="#delivery-detail" data-detail-target="delivery-detail">查看交付明细</a>
+        </article>
+        <article class="panel lead-card">
+          <p class="item-label">订货履约</p>
+          <h3>下单迁移完成，发货迁移启动</h3>
+          <p>一期已迁移客户下单、定价和支付。二期进入工厂发货，涉及手持作业、调度和单据协同。</p>
+          <a class="detail-trigger" href="#migration-progress" data-detail-target="migration-detail">查看两期进展</a>
+        </article>
+        <article class="panel lead-card">
+          <p class="item-label">私域营销</p>
+          <h3>试点目标明确，成效待补录</h3>
+          <p>望直港店提出 200 人充值、2 万元本金的目标。复盘记录直营二店每天约 3–6 笔储值推广，整体达成和活动后复购需补充。</p>
+          <a class="detail-trigger" href="#campaign-detail" data-detail-target="campaign-detail">查看方案与记录</a>
+        </article>
+      </div>
+      <section class="panel store-coverage" aria-labelledby="store-coverage-title">
+        <header class="store-coverage-heading">
+          <h3 id="store-coverage-title">门店覆盖与订单规模</h3>
+          <span>截至 <time datetime="2026-12-01">2026 年 12 月 1 日</time></span>
+        </header>
+        <div class="store-coverage-metrics">
+          <dl class="overview-stats store-coverage-stats" aria-label="门店覆盖">
+            <div><dt>订货门店</dt><dd>约 <strong>130</strong> 家</dd></div>
+            <div><dt><span>收银系统</span><span>部署门店</span></dt><dd>约 <strong>80</strong> 家</dd></div>
+            <div><dt><span>收银系统</span><span>常用门店</span></dt><dd>约 <strong>30</strong> 家</dd></div>
+          </dl>
+          <dl class="overview-stats store-coverage-stats" aria-label="累计订单量">
+            <div><dt>累计门店订单量</dt><dd><strong>20 万+</strong> 单</dd></div>
+            <div><dt>累计订货订单量</dt><dd><strong>15 万+</strong> 单</dd></div>
+          </dl>
+        </div>
+      </section>
+      <dl class="overview-stats" aria-label="项目概览">
+        <div><dt>品牌加盟店</dt><dd><strong>200</strong> 家</dd><dd class="stat-note">复盘材料所述业务规模</dd></div>
+        <div><dt>系统端口</dt><dd><strong>5</strong> 个</dd><dd class="stat-note"><a href="#port-gallery">查看五端界面</a></dd></div>
+        <div><dt>功能条目</dt><dd><strong>224</strong> 条</dd><dd class="stat-note">按功能全景表有效行统计</dd></div>
+      </dl>
+      <aside class="panel summary-priority">
+        <div><h3>建议优先安排二期验收</h3><p>让仓储、门店和财务共同核对发货、收货和对账。门店工具与会员活动先做小范围试点，按实际使用和经营数据决定推广。</p></div>
+        <a class="text-link" href="#plan-decisions">查看待确认事项 ↓</a>
+      </aside>
+    </section>
+
+    <section class="section wrap" id="review" aria-labelledby="review-title">
+      <header class="section-heading">
+        <h2 id="review-title">经营成效与试点记录</h2>
+        <p>复盘披露了物料检索、门店管理和订单推送等效率指标。储值案例另列活动目标及门店记录。</p>
+      </header>
+      <div class="analysis-grid" id="impact">
+        <figure class="panel figure-panel change-figure" aria-labelledby="change-title" aria-describedby="change-note">
+          <div class="panel-heading"><h3 id="change-title">门店效率与系统响应</h3><span class="chart-unit">相对变化（%）</span></div>
+          <div class="change-axis" aria-hidden="true"><span>−60</span><span>−30</span><span>0</span><span>+30</span><span>+60</span></div>
+          <ul class="chart-list">
+            <li class="change-row improvement"><a class="metric-trigger" href="#change-note" data-detail-target="metric-inventory">库存物料检索效率</a><span class="change-track" aria-hidden="true"><i style="--change: 60"></i></span><strong>+60%</strong></li>
+            <li class="change-row improvement"><a class="metric-trigger" href="#change-note" data-detail-target="metric-address">收货地址填写效率</a><span class="change-track" aria-hidden="true"><i style="--change: 40"></i></span><strong>+40%</strong></li>
+            <li class="change-row improvement"><a class="metric-trigger" href="#change-note" data-detail-target="metric-assistant">商家助手管理效率</a><span class="change-track" aria-hidden="true"><i style="--change: 30"></i></span><strong>30%+</strong></li>
+            <li class="change-row improvement"><a class="metric-trigger" href="#change-note" data-detail-target="metric-finance">云星瀚数据同步效率</a><span class="change-track" aria-hidden="true"><i style="--change: 25"></i></span><strong>+25%</strong></li>
+            <li class="change-row decrease"><a class="metric-trigger" href="#change-note" data-detail-target="metric-push">订单推送延迟</a><span class="change-track" aria-hidden="true"><i style="--change: 50"></i></span><strong>−50%</strong></li>
+          </ul>
+          <figcaption class="chart-note" id="change-note">各行基于该指标自身的变化幅度。商家助手按披露下限 30% 绘制。材料未提供样本量、统计周期和计算方法。 <a class="text-link" href="#source-review" data-source-range="7,11-12">复盘材料 · 第 7、11–12 页</a></figcaption>
+        </figure>
+        <aside class="accuracy-panel" aria-labelledby="accuracy-title">
+          <h3 id="accuracy-title">订单推送准确率</h3>
+          <p class="big-value">99.9<span>%</span></p>
+          <div class="accuracy-track" aria-hidden="true"><span></span></div>
+          <div class="accuracy-scale" aria-hidden="true"><span>0%</span><span>100%</span></div>
+          <p>收银与助手端订单推送切换到 MQTT 后，复盘披露准确率达到 99.9%。这一指标反映订单推送，外卖签收和工厂发货属于后续业务环节。</p>
+          <a class="detail-trigger" href="#source-review" data-detail-target="metric-push">查看推送指标口径</a>
+        </aside>
+      </div>
+      <article class="panel campaign figure-panel" id="campaign" aria-labelledby="campaign-title">
+        <div class="panel-heading"><h3 id="campaign-title">7 月私域营销的让利与分担</h3><a class="detail-trigger" href="#campaign-detail" data-detail-target="campaign-detail">查看试点详情</a></div>
+        <div class="campaign-grid">
+          <figure class="offer-figure" aria-labelledby="offer-title">
+            <h4 id="offer-title">每档赠额占充值本金的比例</h4>
+            <div class="chart-key"><span><i class="swatch company" aria-hidden="true"></i>公司承担</span><span><i class="swatch franchise" aria-hidden="true"></i>加盟店承担</span></div>
+            <dl class="offer-list">
+              <div class="offer-row" style="--gift: 12"><dt>充 100 元赠 12 元</dt><dd><span class="offer-track" aria-hidden="true"><i></i></span><strong>12%</strong><small>公司 ¥7.2 · 门店 ¥4.8</small></dd></div>
+              <div class="offer-row" style="--gift: 15"><dt>充 200 元赠 30 元</dt><dd><span class="offer-track" aria-hidden="true"><i></i></span><strong>15%</strong><small>公司 ¥18 · 门店 ¥12</small></dd></div>
+              <div class="offer-row" style="--gift: 50"><dt>望直港店试点</dt><dd><span class="offer-track" aria-hidden="true"><i></i></span><strong>50%</strong><small>充 100 元赠 50 元 · 公司 ¥30 · 门店 ¥20</small></dd></div>
+            </dl>
+            <div class="offer-axis" aria-hidden="true"><span>0%</span><span>25%</span><span>50%</span></div>
+            <figcaption class="chart-note">同样充值 100 元，望直港店试点多赠 38 元，其中公司多承担 22.8 元，加盟店多承担 15.2 元。按本金 3% 发放的邀请奖励与优惠券成本另计。</figcaption>
+          </figure>
+          <div class="campaign-evidence">
+            <h4>目标与门店记录</h4>
+            <dl>
+              <div><dt>整体方案目标</dt><dd><strong>300</strong> 名新增会员，<strong>500</strong> 名消费会员</dd></div>
+              <div><dt>望直港店目标</dt><dd><strong>200</strong> 人充值，<strong>2 万元</strong>本金</dd></div>
+              <div><dt>直营二店记录</dt><dd>每天约 <strong>3–6</strong> 笔储值推广</dd></div>
+            </dl>
+            <p class="fine">材料未披露整体活动和望直港店的达成结果，也未提供活动后的复购数据。</p>
+          </div>
+        </div>
+        <p class="campaign-scenario"><strong>按望直港店目标测算</strong> 若 200 人各充 100 元，试点档需赠额 <strong>1 万元</strong>，其中公司承担 6,000 元、门店承担 4,000 元。同等本金按常规档需赠额 2,400 元。测算只含赠额，邀请奖励和优惠券另计。</p>
+      </article>
+
+      <div class="panel impact evidence-panel" aria-labelledby="review-evidence-title">
+        <div class="panel-heading"><h3 id="review-evidence-title">从交付到经营结果，还要验证什么</h3><a class="detail-trigger" href="#review-evidence-title" data-detail-target="review-measurement">查看取数口径</a></div>
+        <dl class="evidence-list">
+          <div><dt>门店效率</dt><dd>对比同类门店完成商品维护、库存查询的耗时和返工次数，同时看店长周活跃，验证工具是否进入日常使用。</dd></div>
+          <div><dt>业财协同</dt><dd>沿同一订单核对发货、实收、退款及云星瀚单据，记录待处理差异，补足推送指标无法反映的对账结果。</dd></div>
+          <div><dt>会员试点</dt><dd>跟踪充值后的实际消费和 30 天复购，把赠额、券和邀请奖励计入活动成本，再比较不同门店的表现。</dd></div>
+        </dl>
+      </div>
+
+      <section class="panel figure-panel project-value" id="project-value" aria-labelledby="project-value-title">
+        <div class="panel-heading"><h3 id="project-value-title">项目价值测算</h3><span class="chart-unit">年度估算 · 100 家门店</span></div>
+        <p class="value-intro">以 2,160 万元年交易额和有赞、微盟等第三方平台的参考计费口径，按相同功能需求比较两种采购情景。实际套餐、覆盖范围和费率以报价与合同核验。</p>
+        <div class="value-scenarios" aria-label="第三方年度采购情景">
+          <article class="value-scenario">
+            <h4>基础版＋单项加购</h4>
+            <p class="value-amount"><strong>109.98</strong> 万元／年</p>
+            <p>79.98 万元共同费用＋30 万元功能加购。</p>
+            <p class="value-with-payment">计入支付费率差额后，潜在可比价值约 <strong>113.87 万元／年</strong>。</p>
+          </article>
+          <article class="value-scenario">
+            <h4>升级专业版</h4>
+            <p class="value-amount"><strong>149.98</strong> 万元／年</p>
+            <p>79.98 万元共同费用＋70 万元升级差额。</p>
+            <p class="value-with-payment">计入支付费率差额后，潜在可比价值约 <strong>153.87 万元／年</strong>。</p>
+          </article>
+        </div>
+        <dl class="evidence-list value-variable-costs">
+          <div><dt>支付费率差额</dt><dd><strong>¥38,880／年</strong><span>按第三方 0.38% 与爱鸭 0.20% 的费率差计算。</span></dd></div>
+          <div><dt>分账佣金情景</dt><dd><strong>¥43,200／年</strong><span>按同等交易额、分账费率 0.20% 估算。</span></dd></div>
+          <div><dt>网络订单佣金情景</dt><dd><strong>¥324,000／年</strong><span>按每店每日 30 单、每年 360 天、每单 ¥0.30 估算。</span></dd></div>
+        </dl>
+        <p class="fine value-note">两种采购情景二选一，共同费用按各项独立收费估算。分账、网络订单佣金与超单费单列，适用范围和是否叠加待核。测算为毛额，净节省需按核定报价再扣除自研、运维及迁移等增量成本。</p>
+        <details class="panel expandable value-method" id="project-value-method" data-detail>
+          <summary><span>查看 8 项公式与计费口径</span><span class="expand-icon" aria-hidden="true"></span></summary>
+          <div class="details-content">
+            <ol class="value-breakdown">
+              <li><h4>基础版收银系统</h4><p class="value-formula">¥6,800／店／年 × 100 店 = ¥680,000／年</p><p>按参考基础版计。超单参考门槛为 1,000 单／店，统计周期和适用订单待核。超额可能按交易额的 2% 或 ¥0.50／笔计费。</p></li>
+              <li><h4>隐藏技术支持广告与品牌标识</h4><p class="value-formula">单独订购品牌定制标识 = ¥30,000／年</p><p>按一份品牌服务覆盖本次范围估算。也可核对至尊版 ¥59,800／店／年，若 100 店均订购，订阅额为 ¥5,980,000／年。至尊版是替代情景，单独核对包含权益及覆盖门店数。</p></li>
+              <li><h4>交易手续费差额</h4><p class="value-formula">（0.38% − 0.20%）× ¥21,600,000 = ¥38,880／年</p><p>第三方参考费率为 0.38%～0.60%。按同一交易额测算，支付费率差额约为 3.89 万～8.64 万元／年，汇总按 0.38% 情景。</p></li>
+              <li><h4>定制化设计</h4><p class="value-formula">¥800～¥1,500／图，年度预算约 ¥20,000</p><p>按本次设计预算列入共同费用，实际按交付图数与设计范围核对。</p></li>
+              <li><h4>店长增值服务</h4><p class="value-formula">进销存、企业微信等 = ¥69,800／年／100 店以内</p><p>按一个百店服务包估算，确认套餐已含功能和超出 100 店后的费用。</p></li>
+              <li><h4>用户增值服务</h4><p>涉及支付宝小程序、会员储值、礼品卡、满减等功能。单项参考 ¥688～¥1,000／年，购买前按店和套餐核对纳入范围。</p><p class="value-formula">单项加购按 ¥3,000／店／年 × 100 店 = ¥300,000／年</p><p class="value-formula">专业版升级按（¥13,800 − ¥6,800）× 100 店 = ¥700,000／年</p><p>专业版按每店 13,800 元估算，升级差额与单项加购择一计算。</p></li>
+              <li><h4>分账佣金</h4><p class="value-formula">¥21,600,000 × 0.20% = ¥43,200／年</p><p>确认实际需分账的交易额、费率及与支付手续费的关系。</p></li>
+              <li><h4>网络订单佣金</h4><p class="value-formula">¥0.30／笔 × 30 笔／店／日 × 360 日 × 100 店 = ¥324,000／年</p><p>按爱鸭每笔平均 0.30 元的测算口径。第三方参考按成交额的 1% 或 ¥0.50／笔，核对适用渠道与超单费的关系。</p></li>
+            </ol>
+            <p class="value-summary-formula"><strong>共同费用</strong> = 68 万基础订阅＋3 万品牌标识＋2 万设计＋6.98 万店长服务，共 79.98 万元／年。若报价已含其中任何一项，汇总前扣除重叠费用。</p>
+          </div>
+        </details>
+      </section>
+
+      <details class="panel expandable" id="campaign-detail" data-detail>
+        <summary><span>2026 年 7 月会员私域营销</span><span class="expand-icon" aria-hidden="true"></span></summary>
+        <div class="details-content case-grid">
+          <div><h4>整体方案</h4><p>充 100 元赠 12 元，或充 200 元赠 30 元。赠额、优惠券和分享奖励按公司 60%、加盟店 40% 分担。员工、店员或消费者邀请他人充值，可按充值本金的 3% 获得余额奖励。</p></div>
+          <div><h4>活动目标</h4><p>整体方案目标为新增会员 300 名、消费会员 500 名。扬州望直港店计划于 7 月 1–10 日推出充 100 元赠 50 元，目标为 200 人充值、本金 2 万元。</p></div>
+          <div><h4>望直港店的试点对象</h4><p>门店根据优惠券核销人数估算约有 300 名老顾客，计划用储值承接这批顾客的复购。材料提出视效果与世纪园店沟通推广。</p></div>
+          <div><h4>直营门店记录</h4><p>直营一店、二店长期执行充 100 元到账 100 元，赠一袋价值 30 元的 500 克墨鱼仔。复盘记录直营二店每天约完成 3–6 笔储值推广，材料未披露整体方案及望直港店活动的达成结果。</p></div>
+          <a class="text-link" href="#source-review" data-source-range="6-7">复盘材料 · 第 6–7 页</a>
+        </div>
+      </details>
+
+      <details class="panel expandable" id="delivery-detail" data-detail>
+        <summary><span>查看交付与体验优化明细</span><span class="expand-icon" aria-hidden="true"></span></summary>
+        <div class="details-content case-grid">
+          <div>
+            <h4>门店功能上线</h4>
+            <ul class="detail-list">
+              <li><strong>客户充值邀请与专属价</strong>　专属推广码用于统计邀请充值并实时发放奖励。会员等级对应的商品价在收银和下单场景突出展示。</li>
+              <li><strong>商家助手 2.0</strong>　重构交互，补充门店管理、商品配置、员工权限、物料管控与经营、结算看板。</li>
+              <li><strong>会员身份校验</strong>　可用扫码、短信验证码或人工信息核验。</li>
+              <li><strong>收银记账</strong>　交易后自动记录时间、金额和支付方式，支持按维度查询账目。</li>
+              <li><strong>自营外卖</strong>　串联下单、地址定位、配送费核算、配送与签收，门店可导航并标记履约状态。</li>
+              <li><strong>条码收银</strong>　商品绑定条形码后，扫描即可加入收银购物车。</li>
+            </ul>
+          </div>
+          <div>
+            <h4>体验与稳定性优化</h4>
+            <ul class="detail-list">
+              <li><strong>飞书统一身份认证</strong>　工作台免密进入、网页扫码登录，同步账号授权和离职封禁。</li>
+              <li><strong>订单推送</strong>　收银与助手端切换到 MQTT，改善送达准确率与延迟。</li>
+              <li><strong>收货地址</strong>　微信地址一键回填，可调整经纬度定位。</li>
+              <li><strong>云星瀚单据</strong>　日志记录推送状态与异常原因，支持人工处理异常。</li>
+              <li><strong>库存物料</strong>　按编码、类型、商品绑定、售卖和库存余量联合筛选。</li>
+              <li><strong>客户购物车</strong>　重构缓存并在操作节点刷新数据，解决历史数据不同步问题。</li>
+            </ul>
+          </div>
+          <a class="text-link" href="#source-review" data-source-range="7-12">复盘材料 · 第 7–12 页</a>
+        </div>
+      </details>
+
+      <details class="panel expandable" data-detail>
+        <summary><span>项目背景与建设范围</span><span class="expand-icon" aria-hidden="true"></span></summary>
+        <div class="details-content case-grid">
+          <div><h4>工厂与加盟店协同</h4><p>复盘以爱鸭卤味食品工厂和 200 家品牌加盟店为业务背景。门店侧需要缩短交易与库存更新的时间，工厂侧需要衔接订货、生产投料和仓储发货。集团已有从养殖到终端销售的产业链基础，销售、消费者与供应链数据可支撑后续经营分析。</p></div>
+          <div><h4>从门店平台到仓储手持端</h4><p>原材料用客户小程序、门店称重收银机、店长小程序、平台网页说明门店 SaaS 的使用入口。开发范围另计工厂发货，功能全景表将其列为独立的仓储发货手持端。</p></div>
+          <a class="text-link" href="#source-review" data-source-range="1-6">复盘材料 · 第 1–6 页</a>
+          <a class="text-link" href="#source-features" data-source-range="110-121">功能表 · 第 110–121 行</a>
+        </div>
+      </details>
+    </section>
+
+    <section class="section wrap" id="architecture" aria-labelledby="architecture-title">
+      <header class="section-heading">
+        <h2 id="architecture-title">交付进展与履约链路</h2>
+        <p>订货系统分两期迁移。二期关注发货、收货和财务单据之间的衔接。</p>
+      </header>
+      <div class="panel migration-progress" id="migration-progress">
+        <div class="panel-heading"><h3>订货系统迁移</h3><a class="detail-trigger" href="#source-review" data-detail-target="migration-detail">查看范围与状态口径</a></div>
+        <ol class="migration-stages">
+          <li><span class="stage-label done">已完成</span><h4>一期 · 客户下单</h4><p>客户管理、商品定价、订单支付和基础配置。</p></li>
+          <li><span class="stage-label underway">已启动</span><h4>二期 · 工厂发货</h4><p>手持发货、物流与调度、分流点线、单据协同。</p></li>
+        </ol>
+      </div>
+      <ol class="flow panel" aria-label="业务流程概览">
+        <li><strong>门店订货</strong><span>店长提交订货，需求汇总后交给工厂。</span><small>订货汇总</small></li>
+        <li><strong>组织生产</strong><span>安排排产与投料，衔接加工、包装和成本核算。</span><small>生产计划 · BOM</small></li>
+        <li><strong>仓储发货</strong><span>入库后按库位管理，按单分拣装车。</span><small>发货单 · 封包标签</small></li>
+        <li><strong>配送收货</strong><span>按线路配送，门店通过助手确认收货。</span><small>物流交接 · 收货确认</small></li>
+      </ol>
+      <div class="panel handoff" aria-labelledby="handoff-title">
+        <div class="panel-heading"><h3 id="handoff-title">履约与对账的三个交接点</h3><a class="detail-trigger" href="#workflow-detail" data-detail-target="workflow-detail">查看订单如何流转</a></div>
+        <dl>
+          <div><dt>订单确认 → 发货单</dt><dd>后台把已确认的门店订单按规则汇总。发货单既用于仓库履约，也用于推送云星瀚财务单据。</dd><dd><a class="text-link" href="#source-features" data-source-range="195-196">功能表 · 第 195–196 行</a></dd></div>
+          <div><dt>订单量 → 实发量</dt><dd>手持端记录订单和实发的数量与重量，分线路打印封包标签。订货与实发差异可生成客户退款单据。</dd><dd><a class="text-link" href="#source-features" data-source-range="113-114,223">功能表 · 第 113–114、223 行</a></dd></div>
+          <div><dt>门店商品 → 财务物料</dt><dd>商品与物料绑定决定库存换算范围。对接销售单、调拨单还需关联物料并维护金蝶编码。</dd><dd><a class="text-link" href="#source-software" data-source-range="4,6,13,16">软件指引 · 第 4、6、13、16 页</a></dd></div>
+        </dl>
+      </div>
+      <div class="panel impact acceptance-panel" aria-labelledby="acceptance-title">
+        <div class="panel-heading"><h3 id="acceptance-title">二期验收重点</h3><a class="detail-trigger" href="#acceptance-title" data-detail-target="fulfillment-acceptance">查看验收用例</a></div>
+        <p>优先验证正常签收、短发退款和财务推送失败三类场景。仓储、门店和财务按同一笔订单逐单核对，留存差异原因、补录及复核结果。</p>
+      </div>
+      <div class="diagram-grid">
+        <figure class="panel diagram">
+          <a href="./assets/business-architecture.webp" data-detail-image="业务架构图" aria-label="查看业务架构大图">
+            <img src="./assets/business-architecture.webp" width="1660" height="1405" loading="lazy" alt="业务架构图，标注门店、生产、仓储、配送的业务关系及各系统状态">
+          </a>
+          <figcaption><span><strong>业务架构图</strong><small>《爱鸭架构图》第 1 页</small></span><a href="./assets/business-architecture.webp" data-detail-image="业务架构图">查看大图 <span aria-hidden="true">⤢</span></a></figcaption>
+        </figure>
+        <figure class="panel diagram">
+          <a href="./assets/production-flow.webp" data-detail-image="生产流程图" aria-label="查看生产流程大图">
+            <img src="./assets/production-flow.webp" width="1920" height="1490" loading="lazy" alt="生产流程图，展示原料入库、加工、包装、成品入库和发货">
+          </a>
+          <figcaption><span><strong>生产流程图</strong><small>《爱鸭架构图》第 2 页</small></span><a href="./assets/production-flow.webp" data-detail-image="生产流程图">查看大图 <span aria-hidden="true">⤢</span></a></figcaption>
+        </figure>
+      </div>
+      <div class="panel impact">
+        <div class="panel-heading"><h3>系统建设状态</h3><a class="text-link" href="#source-architecture" data-source-range="1">架构图 · 第 1 页</a></div>
+        <dl class="status-grid">
+          <div><dt class="status-live">已上线</dt><dd>会员商城、门店收银、店长助手、运营管理平台、工厂发货系统</dd></div>
+          <div><dt class="status-progress">开发中</dt><dd>司机管理系统</dd></div>
+          <div><dt class="status-planned">未开发</dt><dd>督导管理、生产管理、供应管理、安全巡检系统</dd></div>
+        </dl>
+        <p class="fine">状态沿用架构图图例。仓储管理系统（WMS）在图中作为与工厂发货系统的连接标注。年度复盘另记载工厂发货板块的二期迁移已启动。</p>
+      </div>
+      <section class="panel impact prototype-demos" id="prototype-demos" aria-labelledby="prototype-title">
+        <div class="panel-heading"><h3 id="prototype-title">原型演示</h3></div>
+        <div class="prototype-grid">
+          <article class="panel lead-card">
+            <h4>后台管理</h4>
+            <p>登录益云智店 SaaS 平台原型后，可在经营看板查看会员和订单统计。</p>
+            <figure class="prototype-figure">
+              <a class="prototype-shot" href="./assets/prototype-admin-dashboard.jpg" data-detail-image="后台管理 · 经营看板" data-image-width="1280" data-image-height="720" aria-label="放大后台管理截图">
+                <img src="./assets/prototype-admin-dashboard.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="后台经营看板显示会员总数、订单金额、订单量和会员区域分布">
+                <span aria-hidden="true">⤢</span>
+              </a>
+            </figure>
+            <a class="text-link" href="https://mall.democc.com/" target="_blank" rel="noopener noreferrer">打开后台管理原型 ↗</a>
+          </article>
+          <article class="panel lead-card">
+            <h4>门店语音盘点</h4>
+            <p>口述或输入品名和数量，原型会匹配库存物料并填入盘点数量。</p>
+            <figure class="prototype-figure">
+              <a class="prototype-shot prototype-shot-voice" href="./assets/prototype-voice-inventory.jpg" data-detail-image="门店语音盘点 · 示例识别结果" data-image-width="450" data-image-height="655" aria-label="放大门店语音盘点截图">
+                <img src="./assets/prototype-voice-inventory.jpg" width="450" height="655" loading="lazy" decoding="async" alt="示例口令匹配到八珍香鸡爪，盘点数量填入 6 千克">
+                <span aria-hidden="true">⤢</span>
+              </a>
+            </figure>
+            <a class="text-link" href="https://pd.democc.com/" target="_blank" rel="noopener noreferrer">打开语音盘点原型 ↗</a>
+          </article>
+        </div>
+      </section>
+      <details class="panel expandable" data-detail>
+        <summary><span>查看生产工序与三条包装支线</span><span class="expand-icon" aria-hidden="true"></span></summary>
+        <div class="details-content case-grid">
+          <div><h4>原料入库与加工</h4><p>卸车后入库，原料图示包含冻品和素菜。素菜按去皮、泡发、切块处理。加工主线经冻品解冻、鲜品腌制进入卤制加工，图中列出卤烤、穿签油炸、卤制分拣与熬料等支线，产品装盘后经周转筐或盘转入预冷间。</p></div>
+          <div><h4>气调与锁鲜</h4><p>气调线经过紫外杀菌、分称、气调包装、外观检查和贴标。锁鲜线经过切脖、浇油或拌料、分称、扎口包装、溢量复查和油料灌装。两路汇入装筐、订单核对、分货、复核及打包，再转发货。</p></div>
+          <div><h4>预包装与外包装</h4><p>预包装经过分称、滚揉、拌料、暂存，进入自动或手动包装，再挑拣、杀菌和洗烘。外包装包含二次洗烘、二次挑拣、金属探测、外袋打码，分成多头称装、组合称装、礼盒装和散称装，最后封口装箱、入库及发货。</p></div>
+          <div><h4>单据如何衔接</h4><p>功能表记录订单确认后按规则汇总生成发货单，供仓库履约和云星瀚财务单据推送。订货后台还提供备料计划参考、线路统计、打包流水及物流交接报表。</p></div>
+          <a class="text-link" href="#source-architecture" data-source-range="2">架构图 · 第 2 页</a>
+          <a class="text-link" href="#source-features" data-source-range="195-199,226-228">功能表 · 第 195–199、226–228 行</a>
+        </div>
+      </details>
+    </section>
+
+    <section class="section wrap" id="roadmap" aria-labelledby="roadmap-title">
+      <header class="section-heading">
+        <h2 id="roadmap-title">2027 年规划建议</h2>
+        <p>优先验收订货履约与财务对账，再根据门店工具和会员试点的结果逐步推广。以下季度安排和验收口径供评审。</p>
+      </header>
+      <h3 class="plan-subheading" id="plan-quarters-title">季度里程碑</h3>
+      <ol class="quarter-grid" aria-labelledby="plan-quarters-title">
+        <li class="panel quarter"><span class="quarter-period">第一季度</span><h4>明确范围与基线</h4><p>选定工厂线路、直营和加盟样本门店，盘点二期差异，补齐当前对账、操作耗时和活动数据。</p><p><strong>交付</strong> 试点清单、指标定义和验收用例。</p></li>
+        <li class="panel quarter"><span class="quarter-period">第二季度</span><h4>试点履约与门店工具</h4><p>联测从工厂实发到财务对账的流程，验证移动端商品维护和跨店权限，接通储值活动统计。</p><p><strong>验收</strong> 异常可追溯，金额经财务复核，门店可独立完成关键任务。</p></li>
+        <li class="panel quarter"><span class="quarter-period">第三季度</span><h4>择优扩大覆盖</h4><p>按验收结果增加线路和门店，试用高频商品条码库，对比储值方案的复购与补贴成本。</p><p><strong>推广条件</strong> 问题有明确处理责任，门店通过试点验收，活动成本在批准范围内。</p></li>
+        <li class="panel quarter"><span class="quarter-period">第四季度</span><h4>复核经营成效</h4><p>按直营、加盟和配送线路回看对账、门店使用与会员表现，明确继续推广、调整或停止的事项。</p><p><strong>交付</strong> 年度复盘、改进清单和下一年度优先级。</p></li>
+      </ol>
+
+      <h3 class="plan-subheading" id="plan-tracks">三条工作线与验收口径</h3>
+      <div class="lead-grid" aria-labelledby="plan-tracks">
+        <article class="panel lead-card"><p class="item-label">供应链与财务</p><h4>交付可对账的履约流程</h4><p>覆盖发货、收货差异和退款。以首推成功、异常关闭和单据金额核对作为验收依据。</p><a class="detail-trigger" href="#plan-tracks" data-detail-target="plan-fulfillment">查看履约计划</a></article>
+        <article class="panel lead-card"><p class="item-label">门店运营</p><h4>把高频操作移到手机端</h4><p>优先做商品成本、活动价、物料维护和多店切换，按清单检验 80% 覆盖目标。将语音盘点列为 AI 提效的候选试点。</p><a class="detail-trigger" href="#plan-tracks" data-detail-target="plan-stores">查看门店计划</a></article>
+        <article class="panel lead-card"><p class="item-label">会员运营</p><h4>验证储值能否带来复购</h4><p>试点限时限量活动和二维码归因，按 30 天复购与实发补贴判断是否推广。</p><a class="detail-trigger" href="#plan-tracks" data-detail-target="plan-membership">查看会员计划</a></article>
+      </div>
+
+      <div class="panel impact plan-decisions" id="plan-decisions" aria-labelledby="plan-decisions-title">
+        <h3 id="plan-decisions-title">待管理层确认</h3>
+        <dl class="evidence-list">
+          <div><dt>资源与责任</dt><dd>确认二期验收优先级，以及供应链、财务、门店运营和产品的牵头与签收责任。</dd></div>
+          <div><dt>试点与预算</dt><dd>确定试点线路、直营与加盟门店样本，以及各档活动的补贴上限与分担方式。</dd></div>
+          <div><dt>推广条件</dt><dd>采集基线后确认成功率、处理时限和复购等目标值，商定暂停推广与回退的触发条件。</dd></div>
+        </dl>
+      </div>
+      <details class="panel expandable" id="roadmap-detail" data-detail>
+        <summary><span>复盘材料列出的后续产品计划</span><span class="expand-icon" aria-hidden="true"></span></summary>
+        <div class="details-content case-grid">
+          <div><h4>新功能</h4><ul class="detail-list"><li>建设饮料、零食等高频商品条码库，让门店快速引用商品信息。</li><li>建设私域储值工具，支持限时限量活动、海报、二维码追踪和参与统计。</li></ul></div>
+          <div><h4>优化项</h4><ul class="detail-list"><li>补齐手机端成本、活动价和物料信息维护，目标是覆盖 80% 商品管理功能。</li><li>简化订货系统与云星瀚之间的财务单据衔接。</li><li>支持同一账号管理多店，优化订货及门店配置切换。</li></ul></div>
+          <p>材料未给出具体排期或交付结果。</p>
+          <a class="text-link" href="#source-review" data-source-range="12">年度复盘 · 第 12 页</a>
+        </div>
+      </details>
+    </section>
+
+    <section class="section wrap" id="guides" aria-labelledby="guides-title">
+      <header class="section-heading">
+        <h2 id="guides-title">收银硬件与软件选型</h2>
+        <p>硬件按门店称重工位评估，软件按门店经营、连锁管理和工厂履约评估。</p>
+      </header>
+
+      <aside class="panel selection-recommendation">
+        <h3>建议先做两项试点</h3>
+        <p>硬件以 S2 CC 大小屏版做基准样机，按门店客显需求加测双大屏或独立秤方案。软件继续验收爱鸭自研的订货与对账主链路，用有赞对照验证渠道核销、会员营销和连锁管理能力。</p>
+      </aside>
+
+      <section class="selection-topic" id="hardware-selection" aria-labelledby="hardware-selection-title">
+        <div class="panel-heading selection-heading">
+          <h3 id="hardware-selection-title">硬件选型对比</h3>
+          <a class="detail-trigger" href="#hardware-selection" data-detail-target="selection-hardware-test">查看样机验收条件</a>
+        </div>
+        <figure class="device-showcase" aria-labelledby="device-title">
+          <img src="./assets/sunmi-s2cc.webp" width="615" height="680" loading="lazy" alt="商米 S2 CC 一体式称重收银终端">
+          <figcaption>
+            <h4 id="device-title">商米 SUNMI S2 CC</h4>
+            <p>官网标注两款整机长宽均为 400 × 408 mm，集成称重、收银与打印。</p>
+            <dl class="device-specs">
+              <div><dt>双分度称量</dt><dd>6 / 15 <small>kg</small></dd></div>
+              <div><dt>最小秤量</dt><dd>40 <small>g</small></dd></div>
+              <div><dt>热敏打印</dt><dd>58 <small>mm</small></dd></div>
+            </dl>
+            <a class="text-link" href="https://www.sunmi.com/zh-CN/s2cc/" target="_blank" rel="noopener noreferrer">商米官网技术规格 ↗</a>
+          </figcaption>
+        </figure>
+
+        <div class="lead-grid">
+          <article class="panel selection-card">
+            <p class="item-label">一体式 · 大小屏</p>
+            <h4>ACS-F2521</h4>
+            <p class="selection-spec">15.6 英寸主屏 / 10.1 英寸客屏</p>
+            <dl class="selection-facts">
+              <div><dt>适用</dt><dd>常规称重工位，顾客侧以查看重量、金额为主。</dd></div>
+              <div><dt>优势</dt><dd>整机 9.5 kg、高 553 mm，两款中更轻更低，便于搬移，也较少遮挡柜台视线。</dd></div>
+              <div><dt>取舍</dt><dd>客屏显示面积较小。采购前确认客显交互需求，并用到货样机验证益客收银兼容性。</dd></div>
+            </dl>
+          </article>
+          <article class="panel selection-card">
+            <p class="item-label">一体式 · 双大屏</p>
+            <h4>ACS-F2522</h4>
+            <p class="selection-spec">双 15.6 英寸 FHD 触摸屏</p>
+            <dl class="selection-facts">
+              <div><dt>适用</dt><dd>客显承担自助确认、活动展示等明确任务的工位。</dd></div>
+              <div><dt>优势</dt><dd>双屏支持多点触控，客显可提供更大的展示和交互面积。</dd></div>
+              <div><dt>取舍</dt><dd>较大小屏版高 30 mm、重 2.5 kg。客显功能取决于收银软件适配，采购前应验证是否值得增加投入。</dd></div>
+            </dl>
+          </article>
+          <article class="panel selection-card">
+            <p class="item-label">分体式 · 通用方案</p>
+            <h4>收银终端 + 独立电子秤</h4>
+            <p class="selection-spec">终端与秤体独立选配</p>
+            <dl class="selection-facts">
+              <div><dt>适用</dt><dd>已有可复用终端、需灵活布置柜台或单独更换外设的门店。</dd></div>
+              <div><dt>优势</dt><dd>可按柜台条件选秤和屏幕，设备故障时可分别更换。</dd></div>
+              <div><dt>取舍</dt><dd>对接、走线和售后协调环节更多，须联测读重、去皮、断线重连与换机流程。</dd></div>
+            </dl>
+          </article>
+        </div>
+        <p class="selection-note"><strong>采购配置需核对。</strong> 商米官网列 Android 11，内存与存储可选 3 GB + 32 GB 或 4 GB + 64 GB。内部指引对 ACS-F2521 记载为 Android 7.1、2 GB + 16 GB。签约前以样机、铭牌和报价清单确认实际配置。 <a class="text-link" href="#source-hardware" data-source-range="2-3">内部硬件指引 · 第 2–3 页</a></p>
+      </section>
+
+      <section class="selection-topic" id="software-selection" aria-labelledby="software-selection-title">
+        <div class="panel-heading selection-heading">
+          <h3 id="software-selection-title">自研软件与有赞对比</h3>
+          <a class="detail-trigger" href="#software-selection" data-detail-target="selection-software-test">查看同场景验证清单</a>
+        </div>
+        <div class="lead-grid">
+          <article class="panel selection-card">
+            <p class="item-label">爱鸭现有方案</p>
+            <h4>爱鸭自研系统</h4>
+            <p class="selection-spec">门店经营与工厂履约</p>
+            <dl class="selection-facts">
+              <div><dt>适用</dt><dd>需要联动门店、工厂、仓储与云星瀚的专属流程。</dd></div>
+              <div><dt>优势</dt><dd>已有称重收银、会员储值和店长助手。订货、仓储实发、差异退款和财务单据已有业务规则与功能依据。</dd></div>
+              <div><dt>取舍</dt><dd>持续投入研发、设备适配和门店运维。二期发货到对账仍需联测，移动端商品维护、多店管理和活动归因有待完善。</dd></div>
+            </dl>
+            <a class="text-link" href="#source-review" data-source-range="7-12">爱鸭复盘材料 · 第 7–12 页</a>
+          </article>
+          <article class="panel selection-card">
+            <p class="item-label">有赞 · 门店经营</p>
+            <h4>有赞门店</h4>
+            <p class="selection-spec">线上线下一体化与会员运营</p>
+            <dl class="selection-facts">
+              <div><dt>适用</dt><dd>希望尽快接入外部平台或扩展商城、会员和导购工具的门店。</dd></div>
+              <div><dt>优势</dt><dd>官网列出自营商城、外卖、自提、多平台团购券核销与退券，也提供会员营销、导购和企微相关产品。</dd></div>
+              <div><dt>取舍</dt><dd>需核对各模块的套餐与实施范围，实测称重收银、现有会员余额迁移和渠道订单与库存的一致性。</dd></div>
+            </dl>
+            <a class="text-link" href="https://www.xinlingshou.com/products/mendian" target="_blank" rel="noopener noreferrer">有赞门店产品页 ↗</a>
+          </article>
+          <article class="panel selection-card">
+            <p class="item-label">有赞 · 总部和加盟管理</p>
+            <h4>有赞连锁</h4>
+            <p class="selection-spec">总部、区域与门店的多级管理</p>
+            <dl class="selection-facts">
+              <div><dt>适用</dt><dd>总部需要统一运营多区域直营和加盟门店的连锁品牌。</dd></div>
+              <div><dt>优势</dt><dd>官网列出多层级管理、总部与门店营销配置、资金归集、分佣储值和统一会员运营。</dd></div>
+              <div><dt>取舍</dt><dd>爱鸭的工厂实发、短发退款和云星瀚对账要用同一批订单验收。加盟费用分担、接口权限和结算规则须落实到采购版本。</dd></div>
+            </dl>
+            <a class="text-link" href="https://www.xinlingshou.com/products/liansuo" target="_blank" rel="noopener noreferrer">有赞连锁产品页 ↗</a>
+          </article>
+        </div>
+        <div class="panel impact selection-costs">
+          <div class="panel-heading"><h4>决策前统一核算三年总成本</h4><a class="text-link" href="#project-value">查看百店年度价值测算 ↗</a></div>
+          <dl class="evidence-list">
+            <div><dt>硬件</dt><dd>设备、外设、安装、备机、保修及停机换机。</dd></div>
+            <div><dt>自研</dt><dd>持续开发、设备适配、运维值守、培训及门店支持。</dd></div>
+            <div><dt>采购</dt><dd>订阅、增购模块、实施迁移、接口费用和续约条件。</dd></div>
+          </dl>
+        </div>
+      </section>
+    </section>
+
+    <section class="section wrap" id="features" aria-labelledby="features-title">
+      <header class="section-heading">
+        <p class="eyebrow"><span aria-hidden="true"></span>附录 · 功能明细</p>
+        <h2 id="features-title">五端功能全景</h2>
+        <p>查看五个端口的界面与设备，以及 224 条功能在各端的分布。点击功能名称可查看原表说明和对应行号。</p>
+      </header>
+      <section class="port-gallery" id="port-gallery" aria-labelledby="port-gallery-title">
+        <div class="panel-heading">
+          <h3 id="port-gallery-title">五端界面与设备</h3>
+          <span class="chart-unit">点击图片查看大图</span>
+        </div>
+        <div class="port-gallery-grid">
+          <figure class="panel port-gallery-card">
+            <a class="port-gallery-image" href="./assets/ports/mall-original.png" data-detail-image="会员商城 · 客户端" data-image-width="980" data-image-height="1824" aria-label="查看会员商城大图">
+              <img src="./assets/ports/mall.webp" width="560" height="448" loading="lazy" decoding="async" alt="客户端微信小程序，展示外卖点单和门店自取入口">
+              <span aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>
+              <h4>会员商城</h4><small>客户端 · 微信小程序</small>
+              <a class="text-link" href="#feature-catalog" data-feature-port="mall" aria-label="查看会员商城功能">查看功能 ↘</a>
+            </figcaption>
+          </figure>
+          <figure class="panel port-gallery-card">
+            <a class="port-gallery-image" href="./assets/ports/pos-original.png" data-detail-image="门店收银 · 门店端" data-image-width="979" data-image-height="1824" aria-label="查看门店收银大图">
+              <img src="./assets/ports/pos.webp" width="560" height="448" loading="lazy" decoding="async" alt="显示点单界面的商米称重收银一体机">
+              <span aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>
+              <h4>门店收银</h4><small>门店端 · 商米称重收银一体机</small>
+              <a class="text-link" href="#feature-catalog" data-feature-port="pos" aria-label="查看门店收银功能">查看功能 ↘</a>
+            </figcaption>
+          </figure>
+          <figure class="panel port-gallery-card">
+            <a class="port-gallery-image" href="./assets/ports/assistant-original.png" data-detail-image="店长助手 · 店长端" data-image-width="979" data-image-height="1824" aria-label="查看店长助手大图">
+              <img src="./assets/ports/assistant.webp" width="560" height="448" loading="lazy" decoding="async" alt="店长助手微信小程序的经营数据与订单趋势界面">
+              <span aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>
+              <h4>店长助手</h4><small>店长端 · 微信小程序</small>
+              <a class="text-link" href="#feature-catalog" data-feature-port="assistant" aria-label="查看店长助手功能">查看功能 ↘</a>
+            </figcaption>
+          </figure>
+          <figure class="panel port-gallery-card">
+            <a class="port-gallery-image" href="./assets/ports/admin-original.png" data-detail-image="后台管理 · 平台端" data-image-width="979" data-image-height="1824" aria-label="查看后台管理大图">
+              <img src="./assets/ports/admin.webp" width="560" height="448" loading="lazy" decoding="async" alt="笔记本电脑上的网页管理后台，展示订单趋势与商品排行">
+              <span aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>
+              <h4>后台管理</h4><small>平台端 · PC 网页后台</small>
+              <a class="text-link" href="#feature-catalog" data-feature-port="admin" aria-label="查看后台管理功能">查看功能 ↘</a>
+            </figcaption>
+          </figure>
+          <figure class="panel port-gallery-card">
+            <a class="port-gallery-image" href="./assets/ports/warehouse-original.png" data-detail-image="仓储发货 · 仓配端" data-image-width="979" data-image-height="1824" aria-label="查看仓储发货大图">
+              <img src="./assets/ports/warehouse.webp" width="560" height="448" loading="lazy" decoding="async" alt="仓配端使用的手持扫码设备，配有握柄">
+              <span aria-hidden="true">⤢</span>
+            </a>
+            <figcaption>
+              <h4>仓储发货</h4><small>仓配端 · 手持机应用</small>
+              <a class="text-link" href="#feature-catalog" data-feature-port="warehouse" aria-label="查看仓储发货功能">查看功能 ↘</a>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+      <div class="analysis-grid coverage-grid">
+        <figure class="panel figure-panel port-figure" aria-labelledby="port-chart-title" aria-describedby="port-chart-note">
+          <div class="panel-heading"><h3 id="port-chart-title">各端口收录条数</h3><span class="chart-unit">功能条目（条）</span></div>
+          <div class="port-axis" aria-hidden="true"><span>0</span><span>30</span><span>60</span><span>90</span><span>120</span></div>
+          <ul class="chart-list">
+            <li><a class="port-chart-row" href="#feature-catalog" data-feature-port="admin" style="--count: 108"><span>后台管理</span><span class="port-track" aria-hidden="true"><i></i></span><strong>108</strong><span class="port-arrow" aria-hidden="true">↘</span></a></li>
+            <li><a class="port-chart-row" href="#feature-catalog" data-feature-port="pos" style="--count: 44"><span>门店收银</span><span class="port-track" aria-hidden="true"><i></i></span><strong>44</strong><span class="port-arrow" aria-hidden="true">↘</span></a></li>
+            <li><a class="port-chart-row" href="#feature-catalog" data-feature-port="mall" style="--count: 36"><span>会员商城</span><span class="port-track" aria-hidden="true"><i></i></span><strong>36</strong><span class="port-arrow" aria-hidden="true">↘</span></a></li>
+            <li><a class="port-chart-row" href="#feature-catalog" data-feature-port="assistant" style="--count: 24"><span>店长助手</span><span class="port-track" aria-hidden="true"><i></i></span><strong>24</strong><span class="port-arrow" aria-hidden="true">↘</span></a></li>
+            <li><a class="port-chart-row" href="#feature-catalog" data-feature-port="warehouse" style="--count: 12"><span>仓储发货</span><span class="port-track" aria-hidden="true"><i></i></span><strong>12</strong><span class="port-arrow" aria-hidden="true">↘</span></a></li>
+          </ul>
+          <figcaption id="port-chart-note" class="chart-note">按功能说明所在行统计。使用频次和门店覆盖需结合运营数据判断。 <a class="text-link" href="#source-features" data-feature-preview="all">预览全部功能</a></figcaption>
+        </figure>
+        <figure class="panel figure-panel admin-figure" aria-labelledby="admin-title">
+          <h3 id="admin-title">后台管理占全部条目的</h3>
+          <p class="big-value">48.2<span>%</span></p>
+          <div class="admin-stack" aria-hidden="true"><span class="admin-pos"></span><span class="admin-order"></span><span class="admin-base"></span></div>
+          <dl>
+            <div><dt><i class="swatch admin-pos" aria-hidden="true"></i>收银系统</dt><dd>68 条</dd></div>
+            <div><dt><i class="swatch admin-order" aria-hidden="true"></i>订货系统</dt><dd>36 条</dd></div>
+            <div><dt><i class="swatch admin-base" aria-hidden="true"></i>基础管理</dt><dd>4 条</dd></div>
+          </dl>
+          <figcaption class="chart-note">108 ÷ 224。后台集中维护收银和订货规则，手持端的条目主要集中在发货和设备操作。</figcaption>
+        </figure>
+      </div>
+      <details class="panel expandable workflow-detail" id="workflow-detail" data-detail>
+        <summary><span>两笔订单如何在五个端口间流转</span><span class="expand-icon" aria-hidden="true"></span></summary>
+        <div class="details-content case-grid">
+          <div>
+            <h4>消费者订单</h4>
+            <p>顾客在会员商城选择自取或外卖。自取订单展示核销码，门店可按取单码查单并扫码核销。店长助手同步接收客户端和收银端实时订单，可在手机核销，并从结算明细查入账。</p>
+            <a class="text-link" href="#source-features" data-source-range="3-5,24-29,40-47,90,95">功能表 · 第 3–5、24–29、40–47、90、95 行</a>
+          </div>
+          <div>
+            <h4>门店向工厂订货</h4>
+            <p>店长通过助手查看采购和订单状态、确认支付。后台维护商户价格，并在订单确认后汇总生成发货单。仓库按产品或门店、线路与日期处理发货，打印封包标签。门店收货后在助手确认，订货量与实际发货量的差异可生成退款单据。</p>
+            <a class="text-link" href="#source-features" data-source-range="98-102,113-114,195-200,204,223">功能表 · 第 98–102、113–114、195–200、204、223 行</a>
+          </div>
+        </div>
+      </details>
+      <div class="panel catalog" id="feature-catalog" tabindex="-1">
+        <div class="catalog-controls">
+          <div class="catalog-fields">
+            <div>
+              <label class="search-label" for="feature-search">搜索功能</label>
+              <div class="search-field"><span class="search-icon" aria-hidden="true"></span><input type="search" id="feature-search" placeholder="例如：储值、盘点、发货单" autocomplete="off" aria-controls="feature-list"></div>
+            </div>
+            <div id="feature-area-field" hidden>
+              <label class="search-label" for="feature-area">一级模块</label>
+              <select id="feature-area" aria-controls="feature-list"><option value="">全部模块</option></select>
+            </div>
+          </div>
+          <div class="filters" id="feature-filters" role="group" aria-label="按端口筛选"></div>
+        </div>
+        <div class="catalog-summary"><p id="feature-count" role="status"></p><a class="detail-trigger" href="#source-features" data-feature-preview="filtered">预览功能全景表</a></div>
+        <noscript><p class="empty-state">请启用 JavaScript 以浏览和筛选完整功能目录。</p></noscript>
+        <ul class="feature-list" id="feature-list"></ul>
+        <div class="pagination" id="feature-pagination" hidden>
+          <button type="button" id="feature-prev">上一页</button>
+          <span id="feature-page"></span>
+          <button type="button" id="feature-next">下一页</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap sources" id="sources" aria-labelledby="sources-title">
+      <header class="section-heading"><h2 id="sources-title">资料来源</h2></header>
+      <ul class="sources-list">
+        <li id="source-review"><strong>爱鸭营销系统 2026 年度复盘</strong><span>按本次汇报年度标注。共 12 页，第 12 页列出后续产品计划。</span></li>
+        <li id="source-architecture"><strong>爱鸭架构图</strong><span>业务架构与生产流程 · 2 页</span></li>
+        <li id="source-features"><strong>爱鸭运营系统功能全景表</strong><span>Sheet1 · A3:E230，按 224 个含功能说明的行统计</span></li>
+        <li id="source-software"><strong>门店收银系统 · 软件操作指引</strong><span>登录、商品、库存及分类 · 17 页</span></li>
+        <li id="source-hardware"><strong>门店收银系统 · 硬件操作指引</strong><span>商米 S2 CC 参数、装机及故障排查 · 15 页</span></li>
+        <li><strong><a class="text-link" href="https://www.sunmi.com/zh-CN/s2cc/" target="_blank" rel="noopener noreferrer">商米 S2 CC 官网 ↗</a></strong><span>两款认证型号、显示、称重、打印及接口规格</span></li>
+        <li><strong><a class="text-link" href="https://www.xinlingshou.com/products/mendian" target="_blank" rel="noopener noreferrer">有赞门店官网 ↗</a></strong><span>多渠道经营、会员营销与门店管理</span></li>
+        <li><strong><a class="text-link" href="https://www.xinlingshou.com/products/liansuo" target="_blank" rel="noopener noreferrer">有赞连锁官网 ↗</a></strong><span>总部、区域、门店管理及连锁运营</span></li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><span>爱鸭运营系统 · 2026 年度复盘与 2027 年规划</span><a href="#top">返回顶部 ↑</a></div></footer>
+
+  <dialog class="report-dialog" id="report-detail" aria-labelledby="detail-title">
+    <div class="dialog-shell">
+      <header class="dialog-header">
+        <div class="dialog-heading">
+          <button type="button" class="dialog-back" hidden>← 返回详情</button>
+          <h2 id="detail-title" tabindex="-1"></h2>
+        </div>
+        <form method="dialog"><button class="dialog-close" type="submit" aria-label="关闭详情" autofocus>×</button></form>
+      </header>
+      <div class="dialog-body" id="detail-body"></div>
+    </div>
+  </dialog>
+
+  <template id="feature-sheet-preview">
+    <p class="sheet-scope fine"></p>
+    <div class="preview-toolbar">
+      <p class="sheet-count" role="status"></p>
+      <div class="pagination preview-pagination" role="group" aria-label="预览分页">
+        <button type="button">上一页</button>
+        <button type="button">下一页</button>
+      </div>
+    </div>
+    <table class="feature-sheet" aria-label="Sheet1 功能条目">
+      <thead><tr><th scope="col">功能条目与原表行号</th><th scope="col">功能说明</th></tr></thead>
+      <tbody></tbody>
+    </table>
+    <p class="sheet-empty" hidden>当前筛选没有匹配的功能。关闭弹窗后可调整筛选条件。</p>
+  </template>
+
+  <template id="source-document-preview">
+    <p class="document-note fine" hidden></p>
+    <div class="preview-toolbar">
+      <p class="document-page" role="status"></p>
+      <div class="pagination preview-pagination" role="group" aria-label="引用页导航">
+        <button type="button">上一页</button>
+        <button type="button">下一页</button>
+      </div>
+    </div>
+    <div class="diagram-viewport document-viewport" tabindex="0" role="region">
+      <img alt="" decoding="async">
+    </div>
+    <p class="document-error fine" role="status" hidden>这页原文暂时无法加载。</p>
+  </template>
+
+  <template id="selection-hardware-test" data-title="收银硬件样机验收条件">
+    <dl class="dialog-facts">
+      <div><dt>交付配置</dt><dd>核对型号、系统与固件、内存与存储、客显尺寸及触控、接口、保修和换机承诺。将样机验证通过的配置写入报价清单和采购合同。</dd></div>
+      <div><dt>称重与连续交易</dt><dd>使用同一组爱鸭商品测试净重、去皮、称重计价、小票与客显，覆盖接近最小秤量、两档称量与高峰连续交易。记录误读、重试及交易耗时。</dd></div>
+      <div><dt>异常和换机</dt><dd>模拟弱网、外设断开与重启，核对订单、重量和支付结果，验证恢复后是否漏单或重复。记录备机替换所需时间，并确认故障时由哪一方负责。</dd></div>
+    </dl>
+    <a class="text-link" href="https://www.sunmi.com/zh-CN/s2cc/" target="_blank" rel="noopener noreferrer">商米官网技术规格 ↗</a>
+    <a class="text-link" href="#source-hardware" data-source-range="2-3">内部硬件指引 · 第 2–3 页</a>
+  </template>
+  <template id="selection-software-test" data-title="自研与有赞的同场景验证清单">
+    <dl class="dialog-facts">
+      <div><dt>门店交易</dt><dd>用同一批样例商品验证称重、条码收银、会员价、渠道券核销与退券。逐单核对收款、退款、库存和小票，记录人工处理步骤及所需采购模块。</dd></div>
+      <div><dt>加盟与会员</dt><dd>用直营店和加盟店样例验证总部活动下发、门店授权、跨店会员余额、费用分摊及退款后的结算，确认权限和账本归属。</dd></div>
+      <div><dt>工厂到财务</dt><dd>选一笔门店订货、少量实发和差异退款样例，核对发货单、门店确认及云星瀚入账，验证异常可追溯且重复推送不会造成重复入账。</dd></div>
+      <div><dt>数据与合同</dt><dd>逐项确认商品、会员余额、库存、订单、退款和对账记录的主系统、接口范围及退出时的导出能力。按相同门店数和期限比较三年总成本。</dd></div>
+    </dl>
+    <a class="text-link" href="#source-features" data-source-range="113-114,195-196,223">功能表 · 第 113–114、195–196、223 行</a>
+    <a class="text-link" href="https://www.xinlingshou.com/products/mendian" target="_blank" rel="noopener noreferrer">有赞门店官网 ↗</a>
+    <a class="text-link" href="https://www.xinlingshou.com/products/liansuo" target="_blank" rel="noopener noreferrer">有赞连锁官网 ↗</a>
+  </template>
+  <template id="review-measurement" data-title="经营结果取数口径">
+    <dl class="dialog-facts">
+      <div><dt>门店任务耗时</dt><dd>用同一份任务脚本比较上线前后，从打开对应功能到保存或查到结果，记录完成耗时的中位数、失败和返工。直营、加盟分别汇总，同时记录样本门店数和日期。</dd></div>
+      <div><dt>财务单据差异</dt><dd>从订货订单、仓储发货、门店收货与云星瀚推送日志取数，按订单和单据编号匹配。分别记录数量、金额、超时和重复单据差异，保留处理记录。</dd></div>
+      <div><dt>会员复购</dt><dd>按门店、活动档位和新老会员分组，将充值、首次活动消费及后续订单串联。比较活动前后的同周期表现，条件允许时加入同类型门店作为对照。</dd></div>
+    </dl>
+    <a class="text-link" href="#source-review" data-source-range="6-7,11-12">复盘材料 · 第 6–7、11–12 页</a>
+  </template>
+  <template id="fulfillment-acceptance" data-title="二期履约验收用例">
+    <dl class="dialog-facts">
+      <div><dt>正常签收</dt><dd>以一笔试点订单核对订单编号、发货单编号、门店与线路，确认实发数量或重量与门店确认收货一致，财务可查到对应单据。</dd></div>
+      <div><dt>短发与退款</dt><dd>以订 10 件、实发并确认收到 8 件为测试样例。核对差异能追溯到原单，退款按 2 件差异及实际结算规则计算，财务能复核发货金额和退款金额。</dd></div>
+      <div><dt>财务推送失败</dt><dd>在联测中检验推送失败时能否从日志定位原因，补录或重试后能否保留处理记录，并核对云星瀚是否只收到一笔有效单据。</dd></div>
+    </dl>
+    <a class="text-link" href="#source-review" data-source-range="10-11">复盘材料 · 第 10–11 页</a>
+    <a class="text-link" href="#source-features" data-source-range="113-114,195-196,223">功能表 · 第 113–114、195–196、223 行</a>
+  </template>
+  <template id="plan-fulfillment" data-title="2027 履约与业财计划建议">
+    <dl class="dialog-facts">
+      <div><dt>交付顺序</dt><dd>供应链梳理旧版与新版的订单、实发及收货状态。仓储和门店先跑通典型线路，财务再核对发货、退款和云星瀚入账记录。</dd></div>
+      <div><dt>指标</dt><dd>首推成功率按首次推送成功单据数占应推送单据数计算。按单据编号去重，另报待处理异常数、异常处理时长及对账差异金额。</dd></div>
+      <div><dt>推广前检查</dt><dd>由供应链、试点门店与财务共同验收。确认异常处理责任、补录流程和故障回退方式，再决定是否增加线路。</dd></div>
+    </dl>
+    <a class="text-link" href="#source-review" data-source-range="9-12">复盘材料 · 第 9–12 页</a>
+    <a class="text-link" href="#source-features" data-source-range="195-196,223">功能表 · 第 195–196、223 行</a>
+  </template>
+  <template id="plan-stores" data-title="2027 门店运营计划建议">
+    <dl class="dialog-facts">
+      <div><dt>优先建设</dt><dd>移动端支持成本、活动价与物料维护，增加门店切换时的店名和操作权限提示。条码库先覆盖饮料、零食等高频商品，验证扫码建档和重复条码处理。</dd></div>
+      <div><dt>移动端覆盖率</dt><dd>先确认商品管理功能清单。能在手机端完成、且权限与保存结果通过验收的功能数，除以清单内功能总数。以材料提出的 80% 为评审目标，同时观察门店真实任务完成率。</dd></div>
+      <div><dt>多店权限</dt><dd>抽验同一账号切店后只查看和修改被授权门店的数据，并覆盖撤销授权和提交失败场景。</dd></div>
+      <div><dt>语音盘点与 AI 提效</dt><dd>建议用原型对比手工盘点，记录单次用时、品名、数量和单位的录入准确率，以及人工更正率。重点验证门店噪声、商品别名和单位混用，并保留提交前人工复核。再根据试点结果，评估是否把 AI 辅助录入用到其他高频操作。</dd></div>
+    </dl>
+    <a class="text-link" href="https://pd.democc.com/" target="_blank" rel="noopener noreferrer">门店语音盘点原型 ↗</a>
+    <a class="text-link" href="#source-review" data-source-range="12">复盘材料 · 第 12 页</a>
+    <a class="text-link" href="#source-software" data-source-range="4-8">软件指引 · 第 4–8 页</a>
+  </template>
+  <template id="plan-membership" data-title="2027 会员运营计划建议">
+    <dl class="dialog-facts">
+      <div><dt>先验证活动记录</dt><dd>按门店和档位配置限时限量活动。用海报二维码记录活动来源，追踪参与、充值、赠额、优惠券核销和邀请奖励。</dd></div>
+      <div><dt>观察 30 天复购</dt><dd>在有完整 30 天观察期的活动消费会员中，统计首次活动消费后 30 天内再次完成消费的会员比例。剔除取消、全额退款和纯充值订单，直营与加盟分别看。</dd></div>
+      <div><dt>核算推广成本</dt><dd>分列实发赠额、优惠券核销和邀请奖励，确认公司与门店各自承担金额。结合可比门店的复购变化和批准的补贴上限决定是否继续。</dd></div>
+    </dl>
+    <a class="text-link" href="#source-review" data-source-range="6-7,12">复盘材料 · 第 6–7、12 页</a>
+  </template>
+  <template id="migration-detail" data-title="订货系统两期迁移">
+    <dl class="dialog-facts">
+      <div><dt>一期 · 已完成</dt><dd>完成益客云爱鸭订货系统的客户下单板块迁移，包含系统配置、客户管理、商品定价和订单支付。</dd></div>
+      <div><dt>二期 · 已启动</dt><dd>启动工厂发货板块迁移，包含手持机发货、物流区域规划、车辆调度、分流点线管理，以及发货单与生产指令单协同。</dd></div>
+      <div><dt>状态口径</dt><dd>架构图标注工厂发货系统已上线。复盘记载原有工厂发货板块迁移已启动，材料未给出该迁移的完工或验收结果。</dd></div>
+    </dl>
+    <a class="text-link" href="#source-review" data-source-range="9-10">年度复盘 · 第 9–10 页</a>
+    <a class="text-link" href="#source-architecture" data-source-range="1">爱鸭架构图 · 第 1 页</a>
+  </template>
+  <template id="metric-inventory" data-title="库存物料检索效率">
+    <p class="dialog-value">+60%</p>
+    <p>复盘记录物料查询新增编码、类型、商品绑定状态、售卖情况和库存余量等联合筛选条件。</p>
+    <p class="fine">该值对应物料检索效率。材料未披露样本、统计周期或计算方法。</p>
+    <a class="text-link" href="#source-review" data-source-range="11-12">年度复盘 · 第 11–12 页</a>
+  </template>
+  <template id="metric-address" data-title="收货地址填写效率">
+    <p class="dialog-value">+40%</p>
+    <p>顾客可一键回填微信原始收货地址，并调整经纬度定位。复盘披露的提升对应地址填写环节。</p>
+    <p class="fine">材料未披露样本、统计周期或计算方法。</p>
+    <a class="text-link" href="#source-review" data-source-range="11">年度复盘 · 第 11 页</a>
+  </template>
+  <template id="metric-assistant" data-title="商家助手管理效率">
+    <p class="dialog-value">30%+</p>
+    <p>商家助手 2.0 增加门店管理、商品配置、员工权限和物料管控，提供经营图表及结算明细。</p>
+    <p class="fine">图表以披露下限 30% 绘制。材料未披露样本、统计周期或计算方法。</p>
+    <a class="text-link" href="#source-review" data-source-range="7">年度复盘 · 第 7 页</a>
+  </template>
+  <template id="metric-finance" data-title="云星瀚数据同步效率">
+    <p class="dialog-value">+25%</p>
+    <p>新增单据推送日志，记录每笔数据的状态和异常原因，异常时支持人工干预。</p>
+    <p class="fine">材料未披露样本、统计周期或计算方法。</p>
+    <a class="text-link" href="#source-review" data-source-range="11">年度复盘 · 第 11 页</a>
+  </template>
+  <template id="metric-push" data-title="订单推送准确率与延迟">
+    <dl class="dialog-facts">
+      <div><dt>推送准确率</dt><dd class="dialog-value">99.9%</dd></div>
+      <div><dt>相对推送延迟</dt><dd class="dialog-value">−50%</dd></div>
+    </dl>
+    <p>指标来自收银端和助手端的订单推送升级。系统切换到 MQTT 后，复盘披露了传输准确率和延迟变化。</p>
+    <p class="fine">材料未披露订单样本数、统计周期或延迟基线，外卖签收和工厂发货需用各自的履约数据衡量。</p>
+    <a class="text-link" href="#source-review" data-source-range="11">年度复盘 · 第 11 页</a>
+  </template>
+</body>
+</html>
