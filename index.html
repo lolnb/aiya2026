@@ -7,7 +7,7 @@
   <meta name="description" content="爱鸭运营系统 2026 年度复盘与 2027 年规划建议，涵盖经营成效、项目价值测算、订货履约及硬件与软件选型。">
   <title>爱鸭项目汇报 · 2026 年度复盘与 2027 年规划</title>
   <link rel="icon" type="image/png" sizes="128x128" href="./assets/aiya-logo.png">
-  <link rel="stylesheet" href="./assets/styles.css?v=20261215.1">
+  <link rel="stylesheet" href="./assets/styles.css?v=20261209.16">
   <script defer src="./assets/features.js"></script>
   <script defer src="./assets/report.js?v=20261209.4"></script>
 </head>
@@ -207,40 +207,42 @@
       </div>
 
       <section class="panel figure-panel project-value" id="project-value" aria-labelledby="project-value-title">
-        <div class="panel-heading"><h3 id="project-value-title">项目价值测算</h3><span class="chart-unit">软件年费参考 · 约 80 家收银部署门店</span></div>
-        <p class="value-intro">按有赞官网公示价测算两种采购情景。有赞门店对应门店交易与日常经营，有赞微商城对应独立线上商城与会员运营。</p>
-        <div class="value-scenarios" aria-label="有赞软件年度采购情景">
+        <div class="panel-heading"><h3 id="project-value-title">项目价值测算</h3><span class="chart-unit">年度估算 · 100 家门店</span></div>
+        <p class="value-intro">以 2,160 万元年交易额和有赞、微盟等第三方平台的参考计费口径，按相同功能需求比较两种采购情景。实际套餐、覆盖范围和费率以报价与合同核验。</p>
+        <div class="value-scenarios" aria-label="第三方年度采购情景">
           <article class="value-scenario">
-            <h4>沿用门店套餐内的商城能力</h4>
-            <p class="value-amount"><strong>126.40</strong> 万元／年</p>
-            <p>约 80 家门店按有赞门店专业版 15,800 元／店／年估算，覆盖小程序、全渠道管理、进出存与会员储值。</p>
-            <a class="text-link" href="https://www.youzan.com/intro/wsc/price/stores" target="_blank" rel="noopener noreferrer">有赞门店官方价格</a>
+            <h4>基础版＋单项加购</h4>
+            <p class="value-amount"><strong>109.98</strong> 万元／年</p>
+            <p>79.98 万元共同费用＋30 万元功能加购。</p>
+            <p class="value-with-payment">计入支付费率差额后，潜在可比价值约 <strong>113.87 万元／年</strong>。</p>
           </article>
           <article class="value-scenario">
-            <h4>另购一套独立品牌商城</h4>
-            <p class="value-amount"><strong>128.08</strong> 万元／年</p>
-            <p>门店年费 126.40 万元，加一套有赞微商城专业版 16,800 元／年，用于独立的线上销售与会员运营。</p>
-            <a class="text-link" href="https://www.youzan.com/intro/wsc/price" target="_blank" rel="noopener noreferrer">有赞微商城官方价格</a>
+            <h4>升级专业版</h4>
+            <p class="value-amount"><strong>149.98</strong> 万元／年</p>
+            <p>79.98 万元共同费用＋70 万元升级差额。</p>
+            <p class="value-with-payment">计入支付费率差额后，潜在可比价值约 <strong>153.87 万元／年</strong>。</p>
           </article>
         </div>
-        <p class="fine value-note">两种情景择一。小程序、商品、订单、会员和营销权益按实际配置去重。按约 30 家常用收银门店试算，两种情景分别为 47.40 万元和 49.08 万元／年。价格核对于 2026 年 12 月 15 日。</p>
-        <dl class="evidence-list value-scope">
-          <div><dt>终端与总部授权</dt><dd>有赞门店专业版的一个 POS 点属于限时赠送。称重设备适配、POS 续费、跨店会员、加盟权限及结算以正式报价和试点结果核定。</dd></div>
-          <div><dt>工厂履约与业财协同</dt><dd>以约 130 家订货门店为报价规模，实施范围涵盖门店订货、线路实发、封包、差异退款及云星瀚单据衔接。</dd></div>
-          <div><dt>总成本口径</dt><dd>以上金额为单店标价外推的软件年费。批量折扣、硬件、迁移、实施、交易费和续费按合同核算，再与同期自研运维成本比较。</dd></div>
+        <dl class="evidence-list value-variable-costs">
+          <div><dt>支付费率差额</dt><dd><strong>¥38,880／年</strong><span>按第三方 0.38% 与爱鸭 0.20% 的费率差计算。</span></dd></div>
+          <div><dt>分账佣金情景</dt><dd><strong>¥43,200／年</strong><span>按同等交易额、分账费率 0.20% 估算。</span></dd></div>
+          <div><dt>网络订单佣金情景</dt><dd><strong>¥324,000／年</strong><span>按每店每日 30 单、每年 360 天、每单 ¥0.30 估算。</span></dd></div>
         </dl>
+        <p class="fine value-note">两种采购情景二选一，共同费用按各项独立收费估算。分账、网络订单佣金与超单费单列，适用范围和是否叠加待核。测算为毛额，净节省需按核定报价再扣除自研、运维及迁移等增量成本。</p>
         <details class="panel expandable value-method" id="project-value-method" data-detail>
-          <summary><span>查看五端功能对照与官网报价口径</span><span class="expand-icon" aria-hidden="true"></span></summary>
+          <summary><span>查看 8 项公式与计费口径</span><span class="expand-icon" aria-hidden="true"></span></summary>
           <div class="details-content">
             <ol class="value-breakdown">
-              <li><h4>会员商城</h4><p>爱鸭已有小程序点单、自取、外卖、会员储值、充值卡和营销活动。两类有赞产品的专业版均覆盖小程序和会员储值。仅在需要独立品牌商城且门店套餐无法覆盖时，按总部加购一套微商城。微商城专业版的同城配送另行开通。</p></li>
-              <li><h4>门店收银</h4><p>用有赞门店对照爱鸭称重、去皮、扫码支付、核销、退款及库存盘点。门店专业版支持进出存、全渠道和会员储值，称重外设联动及 POS 点位的长期授权需验收。</p></li>
-              <li><h4>店长助手</h4><p>用有赞门店对照爱鸭手机接单、核销、经营数据和结算查询。门店角色权限及移动端结算范围按实际许可核对，已包含的能力合并计价。</p></li>
-              <li><h4>运营管理后台</h4><p>比对商品与库存管理、活动配置、会员及订单报表。总部统一管理、加盟分账、跨店会员余额和云星瀚单据应按集团权益和接口范围单独核价。</p></li>
-              <li><h4>仓储发货</h4><p>爱鸭支持手持扫码、线路发货、实发称重和封包标签。第三方替代要覆盖订货、实发、差异退款、财务单据全链路，所需软件和接口实施单独询价。</p></li>
+              <li><h4>基础版收银系统</h4><p class="value-formula">¥6,800／店／年 × 100 店 = ¥680,000／年</p><p>按参考基础版计。超单参考门槛为 1,000 单／店，统计周期和适用订单待核。超额可能按交易额的 2% 或 ¥0.50／笔计费。</p></li>
+              <li><h4>隐藏技术支持广告与品牌标识</h4><p class="value-formula">单独订购品牌定制标识 = ¥30,000／年</p><p>按一份品牌服务覆盖本次范围估算。也可核对至尊版 ¥59,800／店／年，若 100 店均订购，订阅额为 ¥5,980,000／年。至尊版是替代情景，单独核对包含权益及覆盖门店数。</p></li>
+              <li><h4>交易手续费差额</h4><p class="value-formula">（0.38% − 0.20%）× ¥21,600,000 = ¥38,880／年</p><p>第三方参考费率为 0.38%～0.60%。按同一交易额测算，支付费率差额约为 3.89 万～8.64 万元／年，汇总按 0.38% 情景。</p></li>
+              <li><h4>定制化设计</h4><p class="value-formula">¥800～¥1,500／图，年度预算约 ¥20,000</p><p>按本次设计预算列入共同费用，实际按交付图数与设计范围核对。</p></li>
+              <li><h4>店长增值服务</h4><p class="value-formula">进销存、企业微信等 = ¥69,800／年／100 店以内</p><p>按一个百店服务包估算，确认套餐已含功能和超出 100 店后的费用。</p></li>
+              <li><h4>用户增值服务</h4><p>涉及支付宝小程序、会员储值、礼品卡、满减等功能。单项参考 ¥688～¥1,000／年，购买前按店和套餐核对纳入范围。</p><p class="value-formula">单项加购按 ¥3,000／店／年 × 100 店 = ¥300,000／年</p><p class="value-formula">专业版升级按（¥13,800 − ¥6,800）× 100 店 = ¥700,000／年</p><p>专业版按每店 13,800 元估算，升级差额与单项加购择一计算。</p></li>
+              <li><h4>分账佣金</h4><p class="value-formula">¥21,600,000 × 0.20% = ¥43,200／年</p><p>确认实际需分账的交易额、费率及与支付手续费的关系。</p></li>
+              <li><h4>网络订单佣金</h4><p class="value-formula">¥0.30／笔 × 30 笔／店／日 × 360 日 × 100 店 = ¥324,000／年</p><p>按爱鸭每笔平均 0.30 元的测算口径。第三方参考按成交额的 1% 或 ¥0.50／笔，核对适用渠道与超单费的关系。</p></li>
             </ol>
-            <p class="value-price-reference"><strong>有赞门店官网标价</strong>　基础版 6,800 元、专业版 15,800 元、旗舰版 26,800 元、至尊版 59,800 元，均为年度标价。</p>
-            <p class="value-price-reference"><strong>有赞微商城官网标价</strong>　专业版 16,800 元、旗舰版 32,800 元、至尊版 59,800 元，均为年度标价。</p>
+            <p class="value-summary-formula"><strong>共同费用</strong> = 68 万基础订阅＋3 万品牌标识＋2 万设计＋6.98 万店长服务，共 79.98 万元／年。若报价已含其中任何一项，汇总前扣除重叠费用。</p>
           </div>
         </details>
       </section>
@@ -498,7 +500,7 @@
           <h3 id="software-selection-title">自研软件与有赞对比</h3>
           <a class="detail-trigger" href="#software-selection" data-detail-target="selection-software-test">查看同场景验证清单</a>
         </div>
-        <div class="lead-grid software-compare-grid">
+        <div class="lead-grid">
           <article class="panel selection-card">
             <p class="item-label">爱鸭现有方案</p>
             <h4>爱鸭自研系统</h4>
@@ -519,18 +521,7 @@
               <div><dt>优势</dt><dd>官网列出自营商城、外卖、自提、多平台团购券核销与退券，也提供会员营销、导购和企微相关产品。</dd></div>
               <div><dt>取舍</dt><dd>需核对各模块的套餐与实施范围，实测称重收银、现有会员余额迁移和渠道订单与库存的一致性。</dd></div>
             </dl>
-            <a class="text-link" href="https://www.youzan.com/intro/wsc/price/stores" target="_blank" rel="noopener noreferrer">有赞门店官方价格</a>
-          </article>
-          <article class="panel selection-card">
-            <p class="item-label">有赞 · 线上商城</p>
-            <h4>有赞微商城</h4>
-            <p class="selection-spec">线上交易、会员运营与推广</p>
-            <dl class="selection-facts">
-              <div><dt>适用</dt><dd>需要独立运营品牌线上商城、会员和营销活动的业务。</dd></div>
-              <div><dt>优势</dt><dd>专业版列有小程序、会员储值、积分、人群运营及营销工具，年费 16,800 元。</dd></div>
-              <div><dt>取舍</dt><dd>与门店套餐的商品、订单及会员能力有重叠。同城配送在专业版按需单独开通。</dd></div>
-            </dl>
-            <a class="text-link" href="https://www.youzan.com/intro/wsc/price" target="_blank" rel="noopener noreferrer">有赞微商城官方价格</a>
+            <a class="text-link" href="https://www.xinlingshou.com/products/mendian" target="_blank" rel="noopener noreferrer">有赞门店产品页</a>
           </article>
           <article class="panel selection-card">
             <p class="item-label">有赞 · 总部和加盟管理</p>
@@ -545,7 +536,7 @@
           </article>
         </div>
         <div class="panel impact selection-costs">
-          <div class="panel-heading"><h4>决策前统一核算三年总成本</h4><a class="text-link" href="#project-value">查看项目价值测算</a></div>
+          <div class="panel-heading"><h4>决策前统一核算三年总成本</h4><a class="text-link" href="#project-value">查看百店年度价值测算</a></div>
           <dl class="evidence-list">
             <div><dt>硬件</dt><dd>设备、外设、安装、备机、保修及停机换机。</dd></div>
             <div><dt>自研</dt><dd>持续开发、设备适配、运维值守、培训及门店支持。</dd></div>
@@ -693,8 +684,7 @@
         <li id="source-software"><strong>门店收银系统 · 软件操作指引</strong><span>登录、商品、库存及分类 · 17 页</span></li>
         <li id="source-hardware"><strong>门店收银系统 · 硬件操作指引</strong><span>商米 S2 CC 参数、装机及故障排查 · 15 页</span></li>
         <li><strong><a class="text-link" href="https://www.sunmi.com/zh-CN/s2cc/" target="_blank" rel="noopener noreferrer">商米 S2 CC 官网</a></strong><span>两款认证型号、显示、称重、打印及接口规格</span></li>
-        <li><strong><a class="text-link" href="https://www.youzan.com/intro/wsc/price/stores" target="_blank" rel="noopener noreferrer">有赞门店官方价格</a></strong><span>单店年度套餐、收银与进出存权益</span></li>
-        <li><strong><a class="text-link" href="https://www.youzan.com/intro/wsc/price" target="_blank" rel="noopener noreferrer">有赞微商城官方价格</a></strong><span>品牌线上商城、会员运营与年度套餐</span></li>
+        <li><strong><a class="text-link" href="https://www.xinlingshou.com/products/mendian" target="_blank" rel="noopener noreferrer">有赞门店官网</a></strong><span>多渠道经营、会员营销与门店管理</span></li>
         <li><strong><a class="text-link" href="https://www.xinlingshou.com/products/liansuo" target="_blank" rel="noopener noreferrer">有赞连锁官网</a></strong><span>总部、区域、门店管理及连锁运营</span></li>
       </ul>
     </section>
@@ -762,8 +752,7 @@
       <div><dt>数据与合同</dt><dd>逐项确认商品、会员余额、库存、订单、退款和对账记录的主系统、接口范围及退出时的导出能力。按相同门店数和期限比较三年总成本。</dd></div>
     </dl>
     <a class="text-link" href="#source-features" data-source-range="113-114,195-196,223">功能表 · 第 113–114、195–196、223 行</a>
-    <a class="text-link" href="https://www.youzan.com/intro/wsc/price/stores" target="_blank" rel="noopener noreferrer">有赞门店官方价格</a>
-    <a class="text-link" href="https://www.youzan.com/intro/wsc/price" target="_blank" rel="noopener noreferrer">有赞微商城官方价格</a>
+    <a class="text-link" href="https://www.xinlingshou.com/products/mendian" target="_blank" rel="noopener noreferrer">有赞门店官网</a>
     <a class="text-link" href="https://www.xinlingshou.com/products/liansuo" target="_blank" rel="noopener noreferrer">有赞连锁官网</a>
   </template>
   <template id="review-measurement" data-title="经营结果取数口径">
