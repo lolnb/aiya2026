@@ -408,19 +408,18 @@ button, summary { cursor: pointer; }
 
 .project-value { margin-top: 18px; }
 .value-intro { margin-top: 6px; color: var(--muted); font-size: 14px; }
-.value-scenarios { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 15px; }
-.value-scenario { padding: clamp(14px, 2vw, 23px); border: 1px solid var(--brand-outline); border-radius: 13px; background: var(--brand-wash); }
-.value-scenario h4 { font-size: clamp(17px, 1.75vw, 22px); }
-.value-scenario p { color: var(--muted); font-size: 14px; }
-.value-scenario .value-amount { margin-block: 7px; color: var(--brand-dark); }
-.value-amount strong { font: 750 clamp(32px, 4vw, 52px)/1.05 var(--number-font); letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
-.value-with-payment { margin-top: 9px; padding-top: 7px; border-top: 1px solid var(--brand-outline); }
-.value-with-payment strong, .value-variable-costs dd > strong { color: var(--brand-dark); }
-.value-variable-costs { margin-top: 16px; }
-.value-variable-costs dd > strong { font: 750 clamp(18px, 2.1vw, 26px)/1.3 var(--number-font); font-variant-numeric: tabular-nums; }
-.value-variable-costs dd > span { display: block; margin-top: 2px; }
+.value-totals { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 15px; }
+.value-total { padding: clamp(14px, 2vw, 23px); border: 1px solid var(--brand-outline); border-radius: 13px; background: var(--brand-wash); }
+.value-total h4 { font-size: clamp(17px, 1.75vw, 22px); }
+.value-total p { color: var(--muted); font-size: 14px; }
+.value-total .value-amount { margin-block: 7px; color: var(--brand-dark); }
+.value-amount strong { font: 750 clamp(27px, 4vw, 52px)/1.05 var(--number-font); letter-spacing: -.035em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.value-facts { margin-top: 16px; }
+.value-facts dd > strong { color: var(--brand-dark); font: 750 clamp(18px, 2.1vw, 26px)/1.3 var(--number-font); font-variant-numeric: tabular-nums; }
+.value-facts dd > span { display: block; margin-top: 2px; }
 .value-note { margin-top: 13px; }
 .value-method { background: var(--brand-wash); }
+.value-method-intro { margin-bottom: 10px; }
 .value-breakdown { display: grid; gap: 10px; margin: 0; padding-inline-start: 23px; }
 .value-breakdown > li { padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; }
 .value-breakdown > li::marker { color: var(--brand); font-weight: 750; }
@@ -712,7 +711,7 @@ html:has(.report-dialog[open]) { overflow: hidden; }
   .prototype-shot { aspect-ratio: 16 / 9; }
   .prototype-shot-voice { aspect-ratio: 1; max-height: 350px; }
   .lead-card, .figure-panel, .accuracy-panel, .impact, .handoff { padding: 18px; }
-  .analysis-grid, .campaign-grid, .handoff dl, .evidence-list { grid-template-columns: minmax(0, 1fr); }
+  .analysis-grid, .campaign-grid, .handoff dl, .evidence-list, .value-totals { grid-template-columns: minmax(0, 1fr); }
   .campaign-grid { gap: 13px; }
   .flow { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .flow { gap: 11px 17px; padding: 14px; }
@@ -733,7 +732,6 @@ html:has(.report-dialog[open]) { overflow: hidden; }
 }
 @media (max-width: 480px) {
   .port-gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; }
-  .value-scenarios { grid-template-columns: minmax(0, 1fr); }
   .quarter-grid { grid-template-columns: minmax(0, 1fr); }
   .change-axis { margin-inline: 0; }
   .change-row { grid-template-columns: minmax(0, 1fr) auto; gap: 3px 7px; font-size: 13px; }
